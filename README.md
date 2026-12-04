@@ -492,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/StardustEnigma/Dsa/tree/master/0707-design-linked-list) |
+| [0901-online-stock-span](https://github.com/StardustEnigma/Dsa/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/StardustEnigma/Dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/StardustEnigma/Dsa/tree/master/1357-apply-discount-every-n-orders) |
 ## Stack
@@ -505,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/StardustEnigma/Dsa/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/StardustEnigma/Dsa/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/StardustEnigma/Dsa/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/StardustEnigma/Dsa/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/StardustEnigma/Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/StardustEnigma/Dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/StardustEnigma/Dsa/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -595,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/StardustEnigma/Dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/StardustEnigma/Dsa/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/StardustEnigma/Dsa/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/StardustEnigma/Dsa/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/StardustEnigma/Dsa/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/StardustEnigma/Dsa/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2487-remove-nodes-from-linked-list](https://github.com/StardustEnigma/Dsa/tree/master/2487-remove-nodes-from-linked-list) |
@@ -626,6 +629,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/StardustEnigma/Dsa/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/StardustEnigma/Dsa/tree/master/1352-product-of-the-last-k-numbers) |
 ## Rolling Hash
 |  |
