@@ -498,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/StardustEnigma/Dsa/tree/master/0155-min-stack) |
 | [0707-design-linked-list](https://github.com/StardustEnigma/Dsa/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/StardustEnigma/Dsa/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/StardustEnigma/Dsa/tree/master/1352-product-of-the-last-k-numbers) |
@@ -507,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/StardustEnigma/Dsa/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/StardustEnigma/Dsa/tree/master/0032-longest-valid-parentheses) |
+| [0155-min-stack](https://github.com/StardustEnigma/Dsa/tree/master/0155-min-stack) |
 | [0402-remove-k-digits](https://github.com/StardustEnigma/Dsa/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/StardustEnigma/Dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/StardustEnigma/Dsa/tree/master/0503-next-greater-element-ii) |
